@@ -4,3 +4,5 @@
 - [day3](day3_homework)
 - [day4](day4_homework)
 - [day5](day5_homework)
+- day6/7 : 주간과제 제출/강의
+- [day8](day8_homework)
