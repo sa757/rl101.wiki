@@ -1,2 +1,2 @@
-## [몬테카를로 구현 실습 코드](https://colab.research.google.com/drive/13ZjmWZxYbKKnAOnZI3hfPISczlrH2t0t) 한번 따라 작성 (Copy & Paste 없이 1번 받아 적기) 약 1시간 소요
+## 코딩실습:[몬테카를로 구현 실습 코드](https://colab.research.google.com/drive/13ZjmWZxYbKKnAOnZI3hfPISczlrH2t0t) 한번 따라 작성 (Copy & Paste 없이 1번 받아 적기) 약 1시간 소요
 - https://colab.research.google.com/drive/1gyxakSA8w67n8SgSNuQi0_dRbk4kadA7?usp=sharing
