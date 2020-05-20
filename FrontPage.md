@@ -10,7 +10,6 @@
 - [day10](day10_homework)
 - [day11](day11_homework)
 - [day12](day12_homework)
-- [day13](day13_homework)
-- [day14](day14_homework)
+- day13/14 : 주간과제 제출/강의[note](note14)
 - [day15](day15_homework)
 - [day16](day16_homework)
