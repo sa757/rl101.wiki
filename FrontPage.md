@@ -13,3 +13,4 @@
 - day13/14 : 주간과제 제출/강의[note](note14)
 - [day15](day15_homework)
 - [day16](day16_homework)
+- [day17](day17_homework)
