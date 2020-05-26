@@ -15,3 +15,5 @@
 - [day16](day16_homework)
 - [day17](day17_homework)
 - [day18](day18_homework)
+- [day19](day19_homework)
+- day20/21 : 주간과제 제출/강의
