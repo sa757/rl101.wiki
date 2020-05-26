@@ -1,0 +1,2 @@
+## [Dyna-Q 실습 코드](https://colab.research.google.com/drive/1NtEMVVsI4TWlzzKql9RYz9XSBgB2j0hR) 손에 익을 때까지 암기 (Copy & Paste 없이 1번 받아 적기) 약 1시간 소요
+- https://colab.research.google.com/drive/15YLc_-3jeZ_L6d5c8DwgFPelDUz-f1xe?usp=sharing
