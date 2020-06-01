@@ -1,0 +1,2 @@
+## [REINFORCE 알고리즘](https://colab.research.google.com/drive/12lOpqEoASn7DvMLM5jNg3WJT2hM0LEAj) 구현 실습 - Tensorflow 2.0 실습 코드 따라서 작성하기
+- https://colab.research.google.com/drive/1WJ1FZ_Lz9sPa9132ZwG3AeqkV4wANTJb?usp=sharing
