@@ -22,3 +22,4 @@
 - [day24](day24_homework)
 - [day25](day25_homework)
 - [day26](day26_homework)
+- day27/28 : 주간과제 제출/강의[note](note14)
